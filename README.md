@@ -1,3 +1,5 @@
+> **Write-up:** [how this project is built, decision by decision](https://ajayautade.com/projects/chat-app) · **Related:** [Deploying a Socket.io chat app: WebSockets through Nginx, Docker Compose and Kubernetes](https://ajayautade.com/blog/socketio-chat-app-nginx-docker-kubernetes)
+
 ## 📝 Introduction:
 
 This project aims to provide a real-time chat experience that's both scalable and secure. With a focus on modern technologies, we're building an application that's easy to use and maintain.
